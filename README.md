@@ -50,8 +50,8 @@
 </p>
 
 <p align="center">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/hasankokk/hasankokk/output/github-snake-dark.svg#gh-dark-mode-only" width="100%" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/hasankokk/hasankokk/output/github-snake.svg#gh-light-mode-only" width="100%" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/hasankokk/hasankokk/output/github-snake-dark.svg?v=2#gh-dark-mode-only" width="100%" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/hasankokk/hasankokk/output/github-snake.svg?v=2#gh-light-mode-only" width="100%" />
 </p>
 
 <p align="center">
