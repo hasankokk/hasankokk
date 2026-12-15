@@ -19,28 +19,12 @@
 <h3 align="center">Stack</h3>
 
 <p align="center">
-  <sub><b>DATABASE</b></sub>&nbsp;
-  <img src="https://img.shields.io/badge/-SQL%20Server-1f4e8c?style=flat-square" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/-T--SQL-1f4e8c?style=flat-square" alt="T-SQL" />
-  <img src="https://img.shields.io/badge/-PostgreSQL-161b22?style=flat-square" alt="PostgreSQL" /><br>
-  <sub><b>BACKEND</b></sub>&nbsp;
-  <img src="https://img.shields.io/badge/-C%23-161b22?style=flat-square" alt="C#" />
-  <img src="https://img.shields.io/badge/-ASP.NET%20Core-161b22?style=flat-square" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/-Node.js-161b22?style=flat-square" alt="Node.js" /><br>
-  <sub><b>WEB</b></sub>&nbsp;
-  <img src="https://img.shields.io/badge/-TypeScript-161b22?style=flat-square" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/-React-161b22?style=flat-square" alt="React" />
-  <img src="https://img.shields.io/badge/-Next.js-161b22?style=flat-square" alt="Next.js" />
-  <img src="https://img.shields.io/badge/-Tailwind%20CSS-161b22?style=flat-square" alt="Tailwind CSS" /><br>
-  <sub><b>MOBILE</b></sub>&nbsp;
-  <img src="https://img.shields.io/badge/-React%20Native-161b22?style=flat-square" alt="React Native" /><br>
-  <sub><b>DESKTOP</b></sub>&nbsp;
-  <img src="https://img.shields.io/badge/-C%2B%2B-161b22?style=flat-square" alt="C++" />
-  <img src="https://img.shields.io/badge/-Qt-161b22?style=flat-square" alt="Qt" />
-  <img src="https://img.shields.io/badge/-Electron-161b22?style=flat-square" alt="Electron" /><br>
-  <sub><b>TOOLS</b></sub>&nbsp;
-  <img src="https://img.shields.io/badge/-Docker-161b22?style=flat-square" alt="Docker" />
-  <img src="https://img.shields.io/badge/-Git-161b22?style=flat-square" alt="Git" />
+  <img src="https://img.shields.io/badge/Database-SQL%20Server%20%C2%B7%20T--SQL%20%C2%B7%20PostgreSQL-1f4e8c?style=flat-square&labelColor=161b22" alt="Database: SQL Server, T-SQL, PostgreSQL" /><br>
+  <img src="https://img.shields.io/badge/Backend-C%23%20%C2%B7%20ASP.NET%20Core%20%C2%B7%20Node.js-21262d?style=flat-square&labelColor=161b22" alt="Backend: C#, ASP.NET Core, Node.js" /><br>
+  <img src="https://img.shields.io/badge/Web-TypeScript%20%C2%B7%20React%20%C2%B7%20Next.js%20%C2%B7%20Tailwind%20CSS-21262d?style=flat-square&labelColor=161b22" alt="Web: TypeScript, React, Next.js, Tailwind CSS" /><br>
+  <img src="https://img.shields.io/badge/Mobile-React%20Native-21262d?style=flat-square&labelColor=161b22" alt="Mobile: React Native" /><br>
+  <img src="https://img.shields.io/badge/Desktop-C%2B%2B%20%C2%B7%20Qt%20%C2%B7%20Electron-21262d?style=flat-square&labelColor=161b22" alt="Desktop: C++, Qt, Electron" /><br>
+  <img src="https://img.shields.io/badge/Tools-Docker%20%C2%B7%20Git-21262d?style=flat-square&labelColor=161b22" alt="Tools: Docker, Git" />
 </p>
 
 <h3 align="center">Activity</h3>
